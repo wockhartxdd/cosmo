@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Чёрные дыры — COSMOS</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars-bg"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">★ COSMOS</a>
+  <ul class="nav-links">
+    <li><a href="index.html" data-page="index">Главная</a></li>
+    <li><a href="planets.html" data-page="planets">Планеты</a></li>
+    <li><a href="blackholes.html" data-page="blackholes">Чёрные дыры</a></li>
+    <li><a href="satellites.html" data-page="satellites">Спутники</a></li>
+    <li><a href="games.html" data-page="games">Игры</a></li>
+    <li><a href="facts.html" data-page="facts">Факты</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div class="section-label">Глубины Вселенной</div>
+  <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem)">ЧЁРНЫЕ ДЫРЫ</h1>
+  <p class="section-desc" style="margin:0 auto">Самые загадочные объекты во Вселенной, где гравитация настолько сильна, что даже свет не может вырваться.</p>
+  <div class="bh-hero-visual"></div>
+</div>
+
+<section class="bh-section">
+  <div class="center">
+    <h2 class="section-title">Знаменитые чёрные дыры</h2>
+    <p class="section-desc">Шесть карточек о самых известных чёрных дырах и связанных с ними явлениях.</p>
+  </div>
+  <div class="bh-grid" id="bhGrid"></div>
+
+  <div class="center">
+    <h2 class="section-title">🎮 Симулятор аккреции</h2>
+    <p class="section-desc">Наблюдайте, как материя закручивается вокруг чёрной дыры, образуя аккреционный диск.</p>
+  </div>
+  <div class="bh-simulator">
+    <canvas id="bhCanvas" width="600" height="400"></canvas>
+    <p>Каждая частица притягивается к центру — иллюстрация гравитационного захвата</p>
+  </div>
+
+  <div class="center">
+    <h2 class="section-title">Типы чёрных дыр</h2>
+    <p class="section-desc">Кликните на тип, чтобы узнать подробности.</p>
+  </div>
+  <div class="bh-accordion" id="bhAccordion"></div>
+</section>
+
+<footer>
+  <p>★ COSMOS &nbsp;|&nbsp; <a href="index.html">На главную</a> &nbsp;|&nbsp; <a href="planets.html">← Планеты</a> &nbsp;|&nbsp; <a href="satellites.html">Спутники →</a></p>
+</footer>
+
+<button class="scroll-top" id="scrollTop" title="Наверх">↑</button>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

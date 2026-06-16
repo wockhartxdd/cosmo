@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>КОСМОС — Путешествие во Вселенную</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars-bg"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">★ COSMOS</a>
+  <ul class="nav-links">
+    <li><a href="index.html" data-page="index">Главная</a></li>
+    <li><a href="planets.html" data-page="planets">Планеты</a></li>
+    <li><a href="blackholes.html" data-page="blackholes">Чёрные дыры</a></li>
+    <li><a href="satellites.html" data-page="satellites">Спутники</a></li>
+    <li><a href="games.html" data-page="games">Игры</a></li>
+    <li><a href="facts.html" data-page="facts">Факты</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <h1 class="hero-title">ВСЕЛЕННАЯ<br>БЕСКОНЕЧНА</h1>
+  <p class="hero-sub">Исследуй космос — от Солнечной системы до глубин галактик</p>
+  <a href="#solar" class="hero-btn"><span>▶ Начать путешествие</span></a>
+  <div class="hero-nav-cards">
+    <a href="planets.html" class="hero-nav-card">
+      <div class="hnc-icon">🪐</div>
+      <div class="hnc-title">ПЛАНЕТЫ</div>
+    </a>
+    <a href="blackholes.html" class="hero-nav-card">
+      <div class="hnc-icon">⚫</div>
+      <div class="hnc-title">ЧЁРНЫЕ ДЫРЫ</div>
+    </a>
+    <a href="satellites.html" class="hero-nav-card">
+      <div class="hnc-icon">🛰️</div>
+      <div class="hnc-title">СПУТНИКИ</div>
+    </a>
+    <a href="facts.html" class="hero-nav-card">
+      <div class="hnc-icon">⚖️</div>
+      <div class="hnc-title">КАЛЬКУЛЯТОР</div>
+    </a>
+    <a href="games.html" class="hero-nav-card">
+      <div class="hnc-icon">🎮</div>
+      <div class="hnc-title">ИГРЫ</div>
+    </a>
+  </div>
+</section>
+
+<section id="solar">
+  <div class="center">
+    <div class="section-label">Интерактивная модель</div>
+    <h2 class="section-title">Солнечная система</h2>
+    <p class="section-desc">Нажми на любую планету, чтобы узнать о ней подробнее. Управляй скоростью и ставь на паузу.</p>
+  </div>
+  <div id="solar-canvas-wrap">
+    <canvas id="solarCanvas" width="900" height="560"></canvas>
+  </div>
+  <div class="planet-info-panel" id="planetInfo">
+    <h3>☀️ Нажми на планету</h3>
+    <p>Щёлкни по любому небесному телу в анимации выше, чтобы увидеть информацию о нём.</p>
+  </div>
+  <div class="speed-controls">
+    <label>СКОРОСТЬ</label>
+    <input type="range" id="speedRange" min="0.1" max="5" step="0.1" value="1">
+    <span class="speed-val" id="speedVal">1.0×</span>
+    <button class="pause-btn" id="pauseBtn">❚❚ ПАУЗА</button>
+  </div>
+</section>
+
+<section id="map-section">
+  <div class="center">
+    <div class="section-label">Интерактивная карта</div>
+    <h2 class="section-title">Карта Солнечной системы</h2>
+    <p class="section-desc">Масштабное соотношение расстояний. <strong style="color:var(--accent-gold)">Кликни на Солнце или любую планету</strong>, чтобы увидеть подробности.</p>
+  </div>
+  <div class="map-wrap">
+    <div class="map-canvas-row">
+      <canvas id="mapCanvas" height="180"></canvas>
+      <div class="map-tooltip" id="mapTooltip"></div>
+    </div>
+    <div class="map-legend" id="mapLegend"></div>
+  </div>
+  <div class="map-info-panel" id="mapInfoPanel">
+    <h3>👆 Кликните на объект</h3>
+    <p>Выберите Солнце или любую планету на карте, чтобы увидеть подробную информацию.</p>
+  </div>
+</section>
+
+<footer>
+  <p>★ COSMOS — Путешествие во Вселенную &nbsp;|&nbsp; <a href="planets.html">Планеты</a> &nbsp;|&nbsp; <a href="blackholes.html">Чёрные дыры</a> &nbsp;|&nbsp; <a href="facts.html">Факты</a></p>
+</footer>
+
+<button class="scroll-top" id="scrollTop" title="Наверх">↑</button>
+
+<!-- Modal -->
+<div class="modal" id="planetModal">
+  <div class="modal-content">
+    <button class="modal-close">×</button>
+    <img id="modalImage" src="" alt="">
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+    <p class="modal-fact" id="modalFact"></p>
+    <div class="modal-stats" id="modalStats"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

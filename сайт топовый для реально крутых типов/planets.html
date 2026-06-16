@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Планеты — COSMOS</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars-bg"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">★ COSMOS</a>
+  <ul class="nav-links">
+    <li><a href="index.html" data-page="index">Главная</a></li>
+    <li><a href="planets.html" data-page="planets">Планеты</a></li>
+    <li><a href="blackholes.html" data-page="blackholes">Чёрные дыры</a></li>
+    <li><a href="satellites.html" data-page="satellites">Спутники</a></li>
+    <li><a href="games.html" data-page="games">Игры</a></li>
+    <li><a href="facts.html" data-page="facts">Факты</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div class="section-label">Энциклопедия</div>
+  <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem)">ПЛАНЕТЫ СОЛНЕЧНОЙ СИСТЕМЫ</h1>
+  <p class="section-desc" style="margin:0 auto">Восемь уникальных миров. Наведи на карточку, чтобы увидеть фото и подробности. Кликни — откроется полная информация.</p>
+</div>
+
+<section id="planets">
+  <div class="planets-grid" id="planetsGrid"></div>
+</section>
+
+<footer>
+  <p>★ COSMOS &nbsp;|&nbsp; <a href="index.html">На главную</a> &nbsp;|&nbsp; <a href="facts.html">Калькулятор веса →</a></p>
+</footer>
+
+<button class="scroll-top" id="scrollTop" title="Наверх">↑</button>
+
+<div class="modal" id="planetModal">
+  <div class="modal-content">
+    <button class="modal-close">×</button>
+    <img id="modalImage" src="" alt="">
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+    <p class="modal-fact" id="modalFact"></p>
+    <div class="modal-stats" id="modalStats"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

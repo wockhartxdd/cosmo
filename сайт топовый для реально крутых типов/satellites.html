@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Спутники — COSMOS</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars-bg"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">★ COSMOS</a>
+  <ul class="nav-links">
+    <li><a href="index.html" data-page="index">Главная</a></li>
+    <li><a href="planets.html" data-page="planets">Планеты</a></li>
+    <li><a href="blackholes.html" data-page="blackholes">Чёрные дыры</a></li>
+    <li><a href="satellites.html" data-page="satellites">Спутники</a></li>
+    <li><a href="games.html" data-page="games">Игры</a></li>
+    <li><a href="facts.html" data-page="facts">Факты</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div class="section-label">Орбитальные аппараты</div>
+  <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem)">СПУТНИКИ</h1>
+  <p class="section-desc" style="margin:0 auto">От Луны до межзвёздного Voyager 1 — всё, что вращается вокруг Земли и других тел.</p>
+</div>
+
+<section>
+  <div class="center">
+    <h2 class="section-title">🌍 Трекер орбит</h2>
+    <p class="section-desc">Наведи курсор на спутник, чтобы увидеть его название.</p>
+  </div>
+  <div class="sat-tracker">
+    <canvas id="satCanvas" width="600" height="400"></canvas>
+  </div>
+
+  <div class="center">
+    <h2 class="section-title">Известные спутники</h2>
+    <p class="section-desc">Восемь самых значимых космических аппаратов и естественных спутников.</p>
+  </div>
+  <div class="sat-grid" id="satGrid"></div>
+</section>
+
+<footer>
+  <p>★ COSMOS &nbsp;|&nbsp; <a href="index.html">На главную</a> &nbsp;|&nbsp; <a href="blackholes.html">← Чёрные дыры</a> &nbsp;|&nbsp; <a href="games.html">Игры →</a></p>
+</footer>
+
+<button class="scroll-top" id="scrollTop" title="Наверх">↑</button>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Игры — COSMOS</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars-bg"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">★ COSMOS</a>
+  <ul class="nav-links">
+    <li><a href="index.html" data-page="index">Главная</a></li>
+    <li><a href="planets.html" data-page="planets">Планеты</a></li>
+    <li><a href="blackholes.html" data-page="blackholes">Чёрные дыры</a></li>
+    <li><a href="satellites.html" data-page="satellites">Спутники</a></li>
+    <li><a href="games.html" data-page="games">Игры</a></li>
+    <li><a href="facts.html" data-page="facts">Факты</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div class="section-label">Мини-игры</div>
+  <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem)">КОСМИЧЕСКИЕ ИГРЫ</h1>
+  <p class="section-desc" style="margin:0 auto">Три игры: проверь знания, реакцию и память!</p>
+</div>
+
+<section id="games">
+  <div class="games-grid">
+
+    <div class="game-card">
+      <div class="game-header">
+        <h3>🚀 Космический Квиз</h3>
+        <p>Проверь знания о космосе — 12 вопросов</p>
+      </div>
+      <div class="game-area">
+        <div class="quiz-score" id="quizScore">Очки: 0 / 0</div>
+        <div class="quiz-question" id="quizQ">Загрузка...</div>
+        <div class="quiz-options" id="quizOpts"></div>
+        <div class="quiz-feedback" id="quizFb"></div>
+        <button class="btn-next" id="btnNext" style="display:none">СЛЕДУЮЩИЙ →</button>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="game-header">
+        <h3>☄️ Уклонение от астероидов</h3>
+        <p>Управляй кораблём мышью — не врезайся!</p>
+      </div>
+      <div class="game-area">
+        <div class="game-hud">
+          <div><div class="hud-val" id="dodgeScore">0</div><div class="hud-label">СЧЁТ</div></div>
+          <button class="btn-game" id="btnDodge">СТАРТ</button>
+          <div><div class="hud-val" id="dodgeLives">❤️❤️❤️</div><div class="hud-label">ЖИЗНИ</div></div>
+        </div>
+        <canvas id="dodgeCanvas" width="288" height="220"></canvas>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="game-header">
+        <h3>🌌 Космическая память</h3>
+        <p>Найди все пары за минимальное время</p>
+      </div>
+      <div class="game-area">
+        <div class="mem-stats">
+          <span>Ходов: <strong id="memMoves">0</strong></span>
+          <span>Пар: <strong id="memPairs">0</strong>/8</span>
+          <span>⏱ <strong id="memTime">0:00</strong></span>
+          <button class="btn-game" id="btnMem" style="margin-left:auto">СБРОС</button>
+        </div>
+        <br>
+        <div class="memory-grid" id="memGrid"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>★ COSMOS &nbsp;|&nbsp; <a href="index.html">На главную</a> &nbsp;|&nbsp; <a href="satellites.html">← Спутники</a> &nbsp;|&nbsp; <a href="facts.html">Факты →</a></p>
+</footer>
+
+<button class="scroll-top" id="scrollTop" title="Наверх">↑</button>
+
+<div class="modal" id="planetModal">
+  <div class="modal-content">
+    <button class="modal-close">×</button>
+    <img id="modalImage" src="" alt="">
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+    <p class="modal-fact" id="modalFact"></p>
+    <div class="modal-stats" id="modalStats"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

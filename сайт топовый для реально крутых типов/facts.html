@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Факты и Калькулятор — COSMOS</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars-bg"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">★ COSMOS</a>
+  <ul class="nav-links">
+    <li><a href="index.html" data-page="index">Главная</a></li>
+    <li><a href="planets.html" data-page="planets">Планеты</a></li>
+    <li><a href="blackholes.html" data-page="blackholes">Чёрные дыры</a></li>
+    <li><a href="satellites.html" data-page="satellites">Спутники</a></li>
+    <li><a href="games.html" data-page="games">Игры</a></li>
+    <li><a href="facts.html" data-page="facts">Факты</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div class="section-label">Удивительное рядом</div>
+  <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem)">ФАКТЫ О КОСМОСЕ</h1>
+  <p class="section-desc" style="margin:0 auto">Вселенная полна сюрпризов, которые бросают вызов воображению.</p>
+</div>
+
+<section id="facts">
+  <div class="facts-grid" id="factsGrid"></div>
+</section>
+
+<section class="calculator-section">
+  <div class="center">
+    <div class="section-label">Интерактивный инструмент</div>
+    <h2 class="section-title">⚖️ Калькулятор веса</h2>
+    <p class="section-desc">Узнайте, сколько бы вы весили на разных планетах Солнечной системы и на Солнце!</p>
+  </div>
+  <div class="calc-wrap">
+    <div class="calc-input-row">
+      <label>ВАШ ВЕС НА ЗЕМЛЕ (КГ)</label>
+      <input type="number" id="weightInput" value="70" min="1" max="1000">
+    </div>
+    <div class="calc-results" id="calcResults"></div>
+  </div>
+</section>
+
+<footer>
+  <p>★ COSMOS &nbsp;|&nbsp; <a href="index.html">На главную</a> &nbsp;|&nbsp; <a href="games.html">← Игры</a> &nbsp;|&nbsp; <a href="planets.html">Планеты →</a></p>
+</footer>
+
+<button class="scroll-top" id="scrollTop" title="Наверх">↑</button>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
